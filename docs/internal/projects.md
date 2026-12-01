@@ -76,6 +76,16 @@
     - Removing bloat from html, css.
 -   Create `simplebrowser.kushaj.com` and document all features, usage guide, and link to `explorechroimum.kushaj.com` for source code walkthrough.
 
+## ExploreCompiler
+
+- `explorecompiler.kushaj.com`
+- Same as [ExploreChromium](#explorechromium) but for LLVM and Rust.
+
+## SimpleLanguage
+
+- `simplelanguage.kushaj.com`
+- Similar to [SimpleBrowser](#simplebrowser) but for LLVM and Rust.
+
 ## OpenDatabase
 
 -   Limit to Postgres mainly
