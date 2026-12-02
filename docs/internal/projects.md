@@ -346,19 +346,21 @@
 
 ### OpenDesignSystem
 
-- This will be the main project for the components.
-- First build the design system using raw css and js. Use modern css to split everything into files. For js use modules.
-- Write extensive documentation on why the code is structured in the given way to meet semantic guidelines, user experience.
-- First folder will contain all the variable like colors and spaces.
-- Second folder will be the reset/html tags. Create styles for each html tag individually.
-- Component folder. This folder will contain the components.
-- After writing js with jsdoc, create a separate version for Qwik.
-- Create a component for all the accessibility needs.
-- Create a top down guide of how to build design system and components. This is framework agnostic as it is just a guide.
-- When building a reference implementation, use vanilla css. For html write raw html tags with a comment string like "import button" in case the compone t relies on other components.
-- Now the tricky part is js.
-- Provide them a stanalone webapp, which will contain the html files used to test the styles and also to guide the users. For each setting like padding, we will show various p tags or something that is relevant to padding on the webpage to make it visually easy for the user to make the decision. Then on the page, we will have different resolutions already setup for them to see the results, so that they don't have to manually scroll.
-- For each component add an error layer. This will apply styles like red margin to the component and use "--ERROR" to provide useful error message. Strip out in production. https://www.youtube.com/watch?v=zXAXpMYnJV8. Alternatively use JS for it, or linter rules
+-   Links
+    - [link](https://sorenblank.com/craft/the-invisible-shape) Menu - The invisible shape
+-   This will be the main project for the components.
+-   First build the design system using raw css and js. Use modern css to split everything into files. For js use modules.
+-   Write extensive documentation on why the code is structured in the given way to meet semantic guidelines, user experience.
+-   First folder will contain all the variable like colors and spaces.
+-   Second folder will be the reset/html tags. Create styles for each html tag individually.
+-   Component folder. This folder will contain the components.
+-   After writing js with jsdoc, create a separate version for Qwik.
+-   Create a component for all the accessibility needs.
+-   Create a top down guide of how to build design system and components. This is framework agnostic as it is just a guide.
+-   When building a reference implementation, use vanilla css. For html write raw html tags with a comment string like "import button" in case the compone t relies on other components.
+-   Now the tricky part is js.
+-   Provide them a stanalone webapp, which will contain the html files used to test the styles and also to guide the users. For each setting like padding, we will show various p tags or something that is relevant to padding on the webpage to make it visually easy for the user to make the decision. Then on the page, we will have different resolutions already setup for them to see the results, so that they don't have to manually scroll.
+-   For each component add an error layer. This will apply styles like red margin to the component and use "--ERROR" to provide useful error message. Strip out in production. https://www.youtube.com/watch?v=zXAXpMYnJV8. Alternatively use JS for it, or linter rules
 
 ### Markdown Editor
 

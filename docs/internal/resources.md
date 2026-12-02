@@ -217,6 +217,8 @@
 
 - [todo-link](https://developer.mozilla.org/en-US/docs/Web/SVG) MDN: SVG
 - [todo-link](https://frontendmasters.com/courses/svg-essentials-animation/) FrontendMasters: SVG Essentials & Animations, v2
+- [todo-link](https://kurtextrem.de/posts/svg-in-js) Breaking up SVG-in-JS
+- [todo-link](https://css-tricks.com/using-svg/) Using SVG CSS Tricks
 
 #### Video
 

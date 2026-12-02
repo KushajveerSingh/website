@@ -61,14 +61,19 @@
 -   Training
     - [link](https://boundless10200.com/coaching-training-plans/boundless-base) Boundless Coaching
     - [link](https://mywhoosh.com/) mywhoosh training plan
+    - [link](https://www.teambath.com/physio-sport-science/physiological-fitness-testing/) University of Bath Sport Science Lab
 -   Learning
     - [link](https://www.youtube.com/playlist?list=PLRzN4bQ3Wq7i8vediNCl-Sd0LNNwEXOYQ) How to ride by CyclingSkills youtube playlist
     - [link](https://roadmancycling.com/blog) Roadmancycling blog
+-   Rides
+    - [link](https://www.tourdetugaloo.com/) Tour De Tugaloo
 
 ### Bowling
 
-- [link](https://www.youtube.com/playlist?list=PLIJkpFPX3BspjxF8mCxq8rWKZ74EYAgxh) The Classroom playlist by Luke Rosdahl
-- [link](https://www.nationalbowlingacademy.com/) National Bowling Academy videos
+-   [link](https://www.youtube.com/playlist?list=PLIJkpFPX3BspjxF8mCxq8rWKZ74EYAgxh) The Classroom playlist by Luke Rosdahl
+-   [link](https://www.nationalbowlingacademy.com/) National Bowling Academy videos
+-   Training
+    - [link](https://www.criticalbowling.com/) Critical bowling Buford, GA
 
 ### Hiking/Marathon
 
@@ -155,9 +160,19 @@
 
 ## Projects
 
-- Create master trail route for entire state/national parks. Use GoPro to document all trails of each park.
-- Create a photograph book of all state parks in Georgia (different seasons). For each state park, create a theme that is unique to that park/culture/history.
-- Visit all states of USA. Find the main attractionj points in each state, pin them on the map and use string to trace a path. Use Road Atlas by Rand McNally and compass to travel instead of GPS.
+-   Create master trail route for entire state/national parks. Use GoPro to document all trails of each park.
+-   Create a photograph book of all state parks in Georgia (different seasons). For each state park, create a theme that is unique to that park/culture/history.
+-   Visit all states of USA. Find the main attractionj points in each state, pin them on the map and use string to trace a path. Use Road Atlas by Rand McNally and compass to travel instead of GPS.
+-   Create a table of contents like thing which links to blog posts of individual creators for adventure related stuff. Outside magazine steals stuff from other creators, and managing creators is hard. So just link to them instead, and let them manage their own page.
+    -   Another option is to let creators create an account, and add their links manually. They can provide list of already accepted keywords, short description as well.
+        - Create a 2 column layout optimized for print.
+        - Creators can copy paste their content directly here to create a print version, with recommended tips.
+        - Images can be either 1 column to 2 columns.
+        - Show the print output so that people can optimiez the last page or odd number of pages.
+        - Give instructions to people on how they can print the magazine at home or print shop monthly.
+        - Before printing give people an option to choose what articles they want to add, and in what order, what pages/content within an article to print as well.
+        - When printing add options to set various accessibility options as well, like font size, colors.
+        - When finished submitting the content, create a zip file with all the PDFs showing how the content looks in various formats like different page sizes, different accessibility options for poeple to review.
 
 ## Resources
 
